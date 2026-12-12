@@ -1,0 +1,1 @@
+finite automata recognize patterns. A DFA can find a pattern in text. Patterns can overlap: ana ana banana.

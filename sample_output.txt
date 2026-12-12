@@ -1,0 +1,19 @@
+CS311 DFA String Pattern Recognition — Example Output
+
+Correctness tests:
+PASS | single match | expected=[6], actual=[6]
+PASS | multiple matches | expected=[0, 8, 12], actual=[0, 8, 12]
+PASS | overlapping matches | expected=[0, 1, 2], actual=[0, 1, 2]
+PASS | no match | expected=[], actual=[]
+PASS | match at beginning and end | expected=[0, 6], actual=[0, 6]
+PASS | case sensitive | expected=[4], actual=[4]
+
+Sample file search (sample_text.txt, pattern="pattern"):
+Occurrences: 2
+Zero-based positions: [26, 53]
+Characters scanned: 107
+
+Performance experiments:
+The program prints a table-like set of measurements for 3 text sizes and
+3 pattern lengths. DFA and baseline match counts are checked for equality.
+Execution-time values are generated on the machine at run time and will vary.

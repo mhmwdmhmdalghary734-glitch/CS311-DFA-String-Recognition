@@ -1,0 +1,33 @@
+CS311 DFA IMPLEMENTATION - TEST CASES
+
+1. Single match
+   Text: hello world
+   Pattern: world
+   Expected positions: [6]
+
+2. Multiple matches
+   Text: cat dog cat cat
+   Pattern: cat
+   Expected positions: [0, 8, 12]
+
+3. Overlapping matches
+   Text: aaaaa
+   Pattern: aaa
+   Expected positions: [0, 1, 2]
+
+4. No match
+   Text: theoretical computer science
+   Pattern: python
+   Expected positions: []
+
+5. Beginning and end
+   Text: abc---abc
+   Pattern: abc
+   Expected positions: [0, 6]
+
+6. Case-sensitive matching
+   Text: Dfa dfa DFA
+   Pattern: dfa
+   Expected positions: [4]
+
+Run main.py to execute these tests. Execution time is measured at runtime.
